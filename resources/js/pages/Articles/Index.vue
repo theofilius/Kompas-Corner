@@ -44,7 +44,7 @@ defineProps<{
   </AppHeaderLayout>
 </template>
 
-<script>
+<script lang="ts">
 import Pagination from '@/components/Pagination.vue';
 export default { components: { Pagination } }
 </script>

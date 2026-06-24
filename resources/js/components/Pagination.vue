@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const props = defineProps<{
+defineProps<{
   links?: Array<{
     url: string | null;
     label: string;
