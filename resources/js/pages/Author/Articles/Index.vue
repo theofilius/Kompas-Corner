@@ -1,10 +1,10 @@
-<script setup>
+<script setup lang="ts">
 import { Link } from '@inertiajs/vue3';
 import AppLayout from '@/layouts/AppLayout.vue';
 import author from '@/routes/author';
 import AppHeaderLayout from '@/layouts/app/AppHeaderLayout.vue';
 
-const props = defineProps({ articles: Object });
+defineProps<{ articles: any }>();
 </script>
 
 <template>

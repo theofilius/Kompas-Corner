@@ -1,9 +1,9 @@
-<script setup>
+<script setup lang="ts">
 import { useForm, Link } from '@inertiajs/vue3';
 import AppHeaderLayout from '@/layouts/app/AppHeaderLayout.vue';
 import author from '@/routes/author';
 
-const props = defineProps({ article: Object, categories: Array });
+const props = defineProps<{ article: any; categories: any[] }>();
 
 const form = useForm({
   title: props.article.title,

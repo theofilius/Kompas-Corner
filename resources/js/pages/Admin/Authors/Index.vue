@@ -1,12 +1,12 @@
-<script setup>
+<script setup lang="ts">
 import { useForm } from '@inertiajs/vue3';
 import AppLayout from '@/layouts/AppLayout.vue';
 import admin from '@/lib/adminRoutes';
 import AppHeaderLayout from '@/layouts/app/AppHeaderLayout.vue';
 
-const props = defineProps({
-  authors: Object // pagination
-});
+defineProps<{
+  authors: any; // pagination
+}>();
 
 const createForm = useForm({ name: '', email: '', password: '' });
 

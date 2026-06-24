@@ -1,12 +1,12 @@
-<script setup>
+<script setup lang="ts">
 import { Link } from '@inertiajs/vue3';
 import articlesRoute from '@/routes/articles';
 import AppHeaderLayout from '@/layouts/app/AppHeaderLayout.vue';
 
-const props = defineProps({
-  articles: Object, // pagination object
-  search: String,
-});
+defineProps<{
+  articles: any; // pagination object
+  search?: string;
+}>();
 </script>
 
 <template>

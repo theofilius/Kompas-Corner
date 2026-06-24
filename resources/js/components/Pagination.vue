@@ -1,5 +1,11 @@
-<script setup>
-const props = defineProps({ links: Array });
+<script setup lang="ts">
+const props = defineProps<{
+  links?: Array<{
+    url: string | null;
+    label: string;
+    active: boolean;
+  }>;
+}>();
 </script>
 
 <template>

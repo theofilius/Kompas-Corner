@@ -1,13 +1,13 @@
-<script setup>
+<script setup lang="ts">
 import { Link, useForm } from '@inertiajs/vue3';
 import AppLayout from '@/layouts/AppLayout.vue';
 import admin from '@/lib/adminRoutes';
 import author from '@/routes/author';
 import AppHeaderLayout from '@/layouts/app/AppHeaderLayout.vue';
 
-const props = defineProps({
-  articles: Object // pagination + with author
-});
+defineProps<{
+  articles: any; // pagination + with author
+}>();
 
 const delForm = useForm({});
 const removeArticle = (id) => {
