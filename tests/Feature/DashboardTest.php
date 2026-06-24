@@ -2,15 +2,12 @@
 
 use App\Models\User;
 
-test('guests are redirected to the login page', function () {
-    $response = $this->get(route('dashboard'));
-    $response->assertRedirect(route('login'));
+test('home redirects to articles index', function () {
+    $response = $this->get(route('home'));
+    $response->assertRedirect(route('articles.index'));
 });
 
-test('authenticated users can visit the dashboard', function () {
-    $user = User::factory()->create();
-    $this->actingAs($user);
-
-    $response = $this->get(route('dashboard'));
+test('articles index page is accessible', function () {
+    $response = $this->get(route('articles.index'));
     $response->assertStatus(200);
 });
